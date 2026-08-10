@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<title>高科大 iPAS 證照班</title>
+<!-- <link rel="icon" href="https://www.apple.com/favicon.ico"/> -->
+<link rel="icon" href="https://github.githubassets.com/favicons/favicon.svg">
+
+
+<!-- Required meta tags -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Bootstrap CSS -->
+<!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css" rel="stylesheet"> -->
+<link href="./bootstrap.min.css" rel="stylesheet">
+<style type="text/css">
+
+@font-face {
+  font-family:'CircleFont';
+  src: url(https://circle472.github.io/ct2022s/hw04/CircleFont_v2.woff2); 
+  /* src: url(CircleFont_v2.woff2); */
+  /* https://cloudconvert.com/ttf-to-woff2 */
+}
+
+body {
+  background-color: rgb(159, 53, 58);
+  color: rgb(159, 53, 58);
+  font-family:'CircleFont';
+  font-size: 14pt;
+}
+
+.container-fluid {
+  width:  90%;
+}
+
+.hw12 {
+  border: 1px solid rgb(159, 53, 58);
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+.twenty {
+  border: 1px solid #f9eced;
+  color: #f9eced;
+  padding: 8px;
+}
+
+.twentykikyo {
+  color: #f9eced;
+  background-color: #6a4c9c;
+}
+
+.twentykonparuiro {
+  color: #f9eced;
+  background-color: #5ac2d9;
+}
+
+.twentyruri {
+  color: #f9eced;
+  background-color: #005CAF;  /* 琉璃 https://nipponcolors.com/#ruri */
+}
+
+.twentygunjyo {
+  color: #f9eced;
+  background-color: #51A8DD;  /* 群青 https://nipponcolors.com/#gunjyo */
+}
+
+.twentyrurikon {
+  color: #f9eced;
+  background-color: #0B346E;  /* 瑠璃紺 https://nipponcolors.com/#rurikon */
+}
+
+.twentysora {
+  color: #f9eced;
+  background-color: #58B2DC;  /* 空 https://nipponcolors.com/#sora */
+}
+
+.twentykon {
+  color: #f9eced;
+  background-color: #0F2540;  /* 紺 https://nipponcolors.com/#kon */
+}
+
+
+.twentykonjyo {
+  color: #f9eced;
+  background-color: #113285;  /* 紺青, KONJYO https://nipponcolors.com/#kon */
+}
+
+.twenty a {
+  color:  yellow;
+}
+
+.twenty a:hover {
+  color: #f9eced;
+  font-size:  16pt;
+}
+
+.thirty {
+  border: 1px solid #f9eced;
+  color: #f9eced;
+}
+
+.ninety {
+  border: 1px solid rgb(159, 53, 58);
+  background-color: #f9eced;
+  padding: 8px;
+}
+
+svg {
+  border: 2px solid rgb(159, 53, 58);
+}
+
+path {
+  pointer-events: all;
+  fill: #f9eced;
+  stroke: rgb(159, 53, 58);
+  stroke-opacity: 0.95;
+  stroke-width: 1px;
+}
+
+.active circle {
+  stroke: #f9eced;
+  stroke-width: 2px;
+}
+
+svg g text {
+  fill: rgba(255, 255, 255, 0.95);
+  background-color: rgba(255, 255, 0, 0.1);
+  text-shadow: 0 0 16px #FF0000, 0 0 16px #000000;
+  font-size: 16pt;
+  text-anchor: middle;
+}
+
+.twenty:hover {
+  /*
+    background-color: rgba(255, 255, 0, 0.1);
+  */
+    box-shadow: 0 0 5px 3px #f9eced;
+    color: cyan; 
+    text-shadow: 0 0 6px #FFFFFF, 0 0 6px #000000;
+}
+
+img:hover {
+    box-shadow: 0 0 1px 1px #f9eced;
+    animation-name: happy;
+    animation-duration: 0.5s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes happy {
+    0% { transform: translateY(0px);}
+    25% {transform: translateY(-15px);}
+    50% {transform: translateY(0px);}
+    75% {transform: translateY(-5px);}
+    100% {transform: translateY(0px);}
+}
+
+.toprow {
+  margin-top: 36px;
+}
+
+.bottomrow {
+  margin-bottom: 36px;
+}
+
+.GFG {
+  margin: -10px auto; 
+  font-family: 'CircleFont', serif;
+  color: yellow; 
+  font-size: 11pt;
+  -webkit-text-stroke-width: 0.1px; 
+  -webkit-text-stroke-color:  yellow;
+  animation: 6s pulsate infinite;
+}
+
+@keyframes pulsate {
+  50% {font-size: 16pt;} /* text-shadow: 0 0 16px #FFF, 0 0 20px #FFF;  */
+  100% {font-size: 11pt;} /* text-shadow: 0 0 16px #FFF, 0 0 20px #FFF;  */
+}
+
+</style>
+</head>
+<body>
+
+<!-- ---------------------- -->
+<div class="container-fluid">
+<!-- ---------------------- -->
+
+  <!-- ------------------------------------------------>
+  <div class="row toprow">
+    <div class="col-md-6 twenty">
+      <h1>高科大 iPAS AI 應用規劃師(初級)證照班</h1>
+      <hr>
+      <h2>iPAS 經濟部產業人才能力鑑定</h2>
+      <h2>(初級)AI應用規劃師</h2>
+      <hr>
+      <a href="https://tjhsieh.github.io/c/ai/ai2026s/hw/nkust.html">https://tjhsieh.github.io/c/ai/ai2026s/hw/nkust.html</a>
+    </div>
+    <div class="col-md-2 twenty">
+    115年 考試日期:<br>
+• 第三次：115/08/15(六)<br>團報: <span class="GFG">4/11 - 7/7</span><br><br>
+• 第四次：115/11/07(六)<br>團報: 7/9 - 9/21<br>
+    </div>
+
+    <div class="col-md-2 twenty">
+      <a href="https://www.zuvio.com.tw/" target="_blank"><img src="./iPAS/zuvio.png" width="60%" style="border-radius: 50%;"></a><br>
+      zuvio 校園、課程代碼: <br><span class="GFG">152290719</span>
+    </div>
+    <div class="col-md-2 twenty">
+      <!-- 1 -->
+      <span id="containersvg"></span>
+
+      <!-- 2 -->
+      <!-- https://github.com/papnkukn/qrcode-svg -->
+      <script src="./qrcode.min.js"></script>
+
+      <!-- 3 -->
+      <script type="text/javascript">
+        // ecl - error correction level: L, M, H, Q
+        var qrcode = new QRCode({ 
+          content: "https://tjhsieh.github.io/c/ai/ai2026s/hw/nkust.html", 
+          join: true, 
+          typeNumber: 8,
+          background: "none", // "#fff"
+          ecl: "L", 
+          padding: 1, 
+          width: 200, 
+          height: 200, 
+          color: "#FFF", // "#6A4C9C" #9F353A #6A4C9C #9F353A https://nipponcolors.com/#enji #6A4C9C https://nipponcolors.com/#kikyo
+          background: "none" }); // "#FFF" #F1EEF7
+        var svg = qrcode.svg();
+        document.getElementById("containersvg").innerHTML = svg;
+      </script>
+
+      <!-- 4 -->
+
+    </div>
+  </div>
+
+  <!-- ------------------------------------------------>
+  <!-- 
+  <div class="row toprow">
+    <div class="col-md-2 twenty"><img src="./img_kitty/133533.svg" width="90%"></div>
+    <div class="col-md-2 twenty"><img src="./img_kitty/hero-kitty.svg" width="90%"></div>
+    <div class="col-md-2 twenty"><img src="./img_kitty/pic03.svg" width="100%"></div>
+    <div class="col-md-2 twenty"><img src="./img_kitty/pic04.svg" width="90%"></div>
+    <div class="col-md-2 twenty"><img src="./img_kitty/pic05.svg" width="100%"></div>
+    <div class="col-md-2 twenty"><img src="./img_kitty/pic06.svg" width="100%"></div>
+  </div>
+  -->
+
+  <!-- twentykikyo -->
+  <!-- twentykonparuiro -->
+
+
+
+  <!-- ------------------------------------------------>
+  <div class="row toprow twentykon">
+    <div class="col-md-2 twenty">樣題、歷屆考題</div>
+    <div class="col-md-6 twenty">評鑑主題(題號)</div>
+    <div class="col-md-2 twenty">評鑑主題(題數統計)</div>
+    <div class="col-md-2 twenty"><a href="https://www.youtube.com/@EasonCheng-l5u" target="_blank">iPAS AI 頻道</a></div>
+  </div>
+
+  <!-- ------------------------------------------------>
+  <div class="row twentygunjyo">
+    <div class="col-md-6 twenty"><a href="./iPAS/115-2-1_his.svg" target="_blank"><img src="./iPAS/115-2-1_his.svg" width="99%"/></a></div>
+    <div class="col-md-6 twenty"><a href="./iPAS/115-2-2_his.svg" target="_blank"><img src="./iPAS/115-2-2_his.svg" width="99%"/></a></div>
+  </div>
+
+  <!-- ------------------------------------------------>
+  <div class="row twentygunjyo">
+    <div class="col-md-2 twenty">
+  10  (12)AI應用規劃83b,r>
+      • <a href="./exam/114-9.pdf" target="_blank">樣題(114年9月版)</a>
+    </div>
+    <div class="col-md-6 twenty">
+      • 114-2 (實際考試) 10 / 12(到考) = 83%, 10 / 13 = 76%</a><br>
+      • 114-4 (模擬考試) 26 / 63 = 41%</a><br>
+      • 115-1 (模擬考試) 24 / 63 = 38%</a><br>
+      • 115-2 (實際考試) 38 / 58(到考) = 65%, 38合格 + 23不合格(20不合格 + 3人未到考),  加研究生: 39 / 59(到考) = 66%</a><br>
+    </div>
+    <div class="col-md-2 twenty"></div>
+    <div class="col-md-2 twenty">
+      <a target="_blank" href="https://www.youtube.com/@EasonCheng-l5u"><img src="./iPAS/channels4_profile_EasonCheng-l5u.jpg" width="45%" style="border-radius: 50%;"></a>
+    </div>
+  </div>
+  
+  <!-- ------------------------------------------------>
+  <div class="row twentyrurikon">
+    <div class="col-md-2 twenty">
+      (初級)AI應用規劃師<br>
+      • <a target="_blank" href="https://drive.google.com/file/d/1Xo7BzGhsvq0sMNmziM7n1a8FsrkAcNIP/view?usp=sharing">114年第四梯次：第一科</a><br>
+      • <a target="_blank" href="https://drive.google.com/file/d/1pvtC3FmBeuk7MHjMxf-xa-WFw1Pb75bV/view?usp=sharing">114年第四梯次：第二科</a><br><br>
+      • 19<br>
+      • 20<br><br>
+
+      • 20<br>
+      • 22<br><br>
+
+      • 25<br>
+      • 32<br><br>
+    </div>
+    <div class="col-md-6 twenty">
+• 1. 人工智慧概念：1、9、10、23、29、30、31、49、50<br><br>
+• 2. 資料處理與分析概念：2、3、12、14、25、32、34、36、37、39、41、43、45、46、48<br><br>
+• 3. 機器學習概念：4、5、6、7、11、13、15、16、17、18、19、20、21、32、33、40、42、44、47<br><br>
+• 4. 鑑別式 AI 與生成式 AI 概念：8、22、24、26、27、28、38<br><br>
+<hr>
+• 1. No code / Low code 概念：1、3、6、33<br><br>
+• 2. AI 應用領域與工具使用：4、5、7、8、9、10、11、12、13、14、15、16、17、18、19、21、22、23、25、26、27、28、29、32、39、40、42、43、44、45、46、47、48、49、50<br><br>
+• 3. AI 導入評估規劃：2、20、24、30、31、34、35、36、37、38、41<br><br>
+    </div>
+    <div class="col-md-2 twenty">
+      <a href="./iPAS/114-4-1.png"><img src="./iPAS/114-4-1.png" width="99%"/></a><hr>
+      <a href="./iPAS/114-4-2.png"><img src="./iPAS/114-4-2.png" width="99%"/></a>
+    </div>
+    <div class="col-md-2 twenty">
+      <a href="https://youtu.be/OvhIRCj6H0Y?si=BVzoMgwTyE_gIZ0l&t=54&list=PLwGaDBtzBoU_wMP6AJi3Az8sEdnIP_1I2&index=6" target="_blank"><img src="./iPAS/2024-4-1.png" width="99%"/></a>
+      <hr>
+      <a href="https://www.youtube.com/@EasonCheng-l5u" target="_blank">iPAS AI</a> 提供<br>
+      114-4 考題解析:<br>
+       • 影片: 
+       <a target="_blank" href="https://www.youtube.com/watch?v=OvhIRCj6H0Y&list=PLwGaDBtzBoU_wMP6AJi3Az8sEdnIP_1I2&index=5">1-1</a>、
+       <a target="_blank" href="https://www.youtube.com/watch?v=-hmWEipUMt8&list=PLwGaDBtzBoU_wMP6AJi3Az8sEdnIP_1I2&index=4">1-2</a>、
+       <a target="_blank" href="https://www.youtube.com/watch?v=CwL8qOMedAc&list=PLwGaDBtzBoU_wMP6AJi3Az8sEdnIP_1I2&index=3">1-3</a>、<br>
+       • 影片:  
+       <a target="_blank" href="https://www.youtube.com/watch?v=6slOm9J-WIY&list=PLwGaDBtzBoU_wMP6AJi3Az8sEdnIP_1I2&index=2">2-1</a>、
+       <a target="_blank" href="https://www.youtube.com/watch?v=ib6x1VP8QKU&list=PLwGaDBtzBoU_wMP6AJi3Az8sEdnIP_1I2&index=1">2-2</a>、<br>
+       • 講義: 
+       <a target="_blank" href="https://drive.google.com/file/d/12p4VDXhsf7p9e0I5BSXKHlOzr2_8I9iO/view?usp=drive_link">1-1</a>、
+       <a target="_blank" href="https://drive.google.com/file/d/1U8zhGjgfliuxE0H7G71F1zYS4QPE_rq8/view?usp=drive_link">1-2</a>、
+       <a target="_blank" href="https://drive.google.com/file/d/1ZFpIiRL5sPxM6_1Qp-VlhGza2x0_Mqg-/view?usp=drive_link">1-3</a>、<br>
+       • 講義:  
+       <a target="_blank" href="https://drive.google.com/file/d/13J29pybL4_e3isEoaVXsyPTdK_YC1THG/view?usp=drive_link">2-1</a>、
+       <a target="_blank" href="https://drive.google.com/file/d/13nrad6hDOnOahnkd_sgLw7vt8yYA_jbb/view?usp=drive_link">2-2</a>、<br>
+
+      <!-- • 講義: <a href="https://drive.google.com/drive/folders/10bUNzhInir9-C1HZq_otObshjIZdGGzN" target="_blank"></a><br> -->
+
+      <hr>
+      資料分享:<br>
+      • 影片: <a href="https://www.youtube.com/watch?v=W5r2i9I0xno" target="_blank">115.03.13 線上分享</a><br>
+      • 講義: <a href="https://drive.google.com/file/d/1K-svvRFv0zdLu-6obUKFs5wl9NAPpMR4/view?usp=drive_link" target="_blank">分享資料</a><br>
+      • 講義: <a href="https://drive.google.com/file/d/1tqF2KYkdPQoxckn1K5rQN-TqSo-NMpcT/view?usp=drive_link" target="_blank">重點整理講義</a><br>
+    </div>
+  </div>
+
+  <!-- ------------------------------------------------>
+  <div class="row twentyruri">
+    <div class="col-md-2 twenty">
+      (初級)AI應用規劃師<br>
+      • <a target="_blank" href="https://drive.google.com/file/d/1CDb1dFxeRS72nFqoPNMyzm1gxn_TZs2E/view?usp=sharing">115年第一梯次：第一科</a><br>
+      • <a target="_blank" href="https://drive.google.com/file/d/1PkcyLixBKmtsxkB2u7u5Pqlm-ksPYjJh/view?usp=sharing">115年第一梯次：第二科</a>
+    </div>
+    <div class="col-md-6 twenty">
+• 1. 人工智慧概念	2, 13, 14, 23, 35, 36, 37, 38	<!-- 8--><br><br>
+• 2. 資料處理與分析概念	1, 4, 5, 6, 15, 16, 17, 18, 44, 46 <!--	10--><br><br>
+• 3. 機器學習概念	3, 7, 8, 9, 19, 20, 22, 26, 27, 28, 29, 30, 31, 32, 33, 34, 39, 40, 43, 45, 47, 48, 49, 50<br><br>
+• 4. 鑑別式 AI 與生成式 AI 概念	10, 11, 12, 21, 24, 25, 41, 42<br><br>
+<hr>
+• 1. No-Code / Low-Code 概念	3, 7, 8, 11, 27, 29, 32, 33, 34, 49<br><br>
+• 2. AI 應用領域與工具使用	2, 5, 6, 9, 10, 12, 13, 14, 15, 16, 17, 18, 20, 21, 22, 23, 26, 30, 31, 35, 36, 37, 40, 42, 45<br><br>
+• 3. AI 導入評估規劃	1, 4, 19, 24, 25, 28, 38, 39, 41, 43, 44, 46, 47, 48, 50<br><br>
+    </div>
+    <div class="col-md-2 twenty">
+      <a href="./iPAS/115-1-1.png"><img src="./iPAS/115-1-1.png" width="99%"/></a><hr>
+      <a href="./iPAS/115-1-2.png"><img src="./iPAS/115-1-2.png" width="99%"/></a>
+    </div>
+    <div class="col-md-2 twenty">
+      <a href="https://www.youtube.com/@EasonCheng-l5u" target="_blank">iPAS AI</a> 提供<br>
+      115-1 心得:<br>
+       • 影片: 
+       <a target="_blank" href="https://www.youtube.com/watch?v=HD3oxm3ywxE">考題分享</a>
+       <hr>
+      • 講義: <a href="https://docs.google.com/presentation/d/1qL63kOloK_WvUm0TdbSUp90QOB53DDxO/edit?usp=drive_link&ouid=115156210972726726940&rtpof=true&sd=true" target="_blank">115(第一科)</a><br>
+      • 講義: <a href="https://docs.google.com/presentation/d/1rueDTcr3njZ63C8NdZnu6qVjCg5dM2x-/edit?usp=drive_link&ouid=115156210972726726940&rtpof=true&sd=true" target="_blank">115(第二科)</a><br>
+    </div>
+  </div>
+
+
+  <!-- ------------------------------------------------>
+  <div class="row twentykonjyo">
+    <div class="col-md-2 twenty">
+      (初級)AI應用規劃師<br>
+      • <a target="_blank" href="https://drive.google.com/file/d/1zHABLywZ3aiJAda88DTSyk2WxY54YGTf/view?usp=sharing">115年第二梯次：第一科</a><br>
+      • <a target="_blank" href="https://drive.google.com/file/d/1A_HAfJD5dxbuV8sxO1P8EIYLxWp15hwC/view?usp=sharing">115年第二梯次：第二科</a>
+    </div>
+    <div class="col-md-6 twenty">
+• 1. 人工智慧概念（11題） 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 20 <!-- 8--><br><br>
+• 2. 資料處理與分析概念（6題）  12, 13, 17, 18, 23, 48 <!-- 10--><br><br>
+• 3. 機器學習概念（23題） 2, 14, 15, 16, 19, 21, 22, 24, 25, 26, 27, 28, 30, 31, 32, 36, 37, 38, 41, 42, 43, 45, 46<br><br>
+• 4. 鑑別式 AI 與生成式（10題） AI 概念  29, 33, 34, 35, 39, 40, 44, 47, 49, 50<br><br>
+<hr>
+• 1. No-Code / Low-Code 概念（11題）  1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 13<br><br>
+• 2. AI 應用領域與工具使用（33題） 4, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 45, 48, 49<br><br>
+• 3. AI 導入評估規劃 （6題） 28, 43, 44, 46, 47, 50<br><br>
+    </div>
+    <div class="col-md-2 twenty">
+      <a href="./iPAS/115-2-1.png"><img src="./iPAS/115-2-1.png" width="99%"/></a><hr>
+      <a href="./iPAS/115-2-2.png"><img src="./iPAS/115-2-2.png" width="99%"/></a>
+    </div>
+    <div class="col-md-2 twenty">
+    </div>
+  </div>
+
+
+    <!-- ------------------------------------------------>
+  <div class="row toprow">
+    <div class="col-md-2 twenty"><img src="./img_kitty/133533.svg" width="90%"></div>
+    <div class="col-md-2 twenty"><img src="./img_kitty/hero-kitty.svg" width="90%"></div>
+    <div class="col-md-2 twenty"><img src="./img_kitty/pic03.svg" width="100%"></div>
+    <div class="col-md-2 twenty"><img src="./img_kitty/pic04.svg" width="90%"></div>
+    <div class="col-md-2 twenty"><img src="./img_kitty/pic05.svg" width="100%"></div>
+    <div class="col-md-2 twenty"><img src="./img_kitty/pic06.svg" width="100%"></div>
+  </div>
+
+  <!-- ------------------------------------------------>
+  <div class="row toprow twentykikyo">
+    <div class="col-md-2 twenty">科目</div>
+    <div class="col-md-2 twenty">產業AI人才種子三日班課程</div>
+    <div class="col-md-2 twenty">評鑑主題</div>
+    <div class="col-md-2 twenty"><a href="https://www.ipas.org.tw/api/proxy/uploads/certification_attachment/8039a24c849c4fb4a6dd7f942576d4f8/AI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB%E8%83%BD%E5%8A%9B%E9%91%91%E5%AE%9A_%E8%A9%95%E9%91%91%E5%85%A7%E5%AE%B9%E7%AF%84%E5%9C%8D%E5%8F%83%E8%80%83_11502_20260226173740.pdf">備註</a></div>
+    <div class="col-md-2 twenty">評鑑內容 <a href="https://www.youtube.com/@EasonCheng-l5u" target="_blank">iPAS AI 頻道</a></div>
+    <div class="col-md-2 twenty">評鑑內容 <a href="https://www.youtube.com/@EasonCheng-l5u" target="_blank">iPAS AI 頻道</a></div>
+  </div>
+
+
+
+ <!-- ------------------------------------------------>
+  <div class="row">
+    <div class="col-md-2 twenty">1.<br>人工智慧基礎概論</div>
+    <div class="col-md-2 twenty">
+      •【第一日】<a target="_blank" href="https://drive.google.com/file/d/18ENFwDNUVdlQWpepTdgJ57eElirwmmBe/view?usp=sharing">第1-59頁</a>
+    </div>
+    <div class="col-md-2 twenty">L111 人工智慧概念<br><a target="_blank" href="https://drive.google.com/file/d/1A8ZvPrXoXxJYp03_1HaPsD7M6P5a5VlL/view?usp=sharing">指引一 </a></div>
+    <div class="col-md-2 twenty">
+      • 如框架、 歐盟、數位發展部《公部門人工智慧應用參考手冊》、《AI 產品與系統評測》、 金融監督管理委員會《金融業運用人工智慧（AI）指引》等國內外相關政策法規、AI 風險評估與監管等
+    </div>
+    <div class="col-md-2 twenty">
+      • <a target="_blank" href="https://www.youtube.com/watch?v=xu7AKnzS5iY&list=PLwGaDBtzBoU9gjO2xGFxpA_VhYICZZVvj&index=2" target="_blank">L11101 AI的定義與分類</a><br>
+      • <a target="_blank" href="https://www.youtube.com/watch?v=M3hliceeNaY&list=PLwGaDBtzBoU9gjO2xGFxpA_VhYICZZVvj&index=3" target="_blank">L11102 AI治理概念</a></a>
+    </div>
+    <div class="col-md-2 twenty">
+      • <a target="_blank" href="https://drive.google.com/file/d/1mFXsFkG0Cjk6DBXpxb5rFqTdwC0lBHkf/view?usp=drive_link">講義</a><br>
+      • <a target="_blank" href="https://drive.google.com/file/d/18W8g-ht-sIuWyAQu7Co0H3R6Yq1ULOU7/view?usp=drive_link">講義</a>
+    </div>
+  </div>
+
+ <!-- ------------------------------------------------>
+  <div class="row">
+    <div class="col-md-2 twenty">1.<br>人工智慧基礎概論</div>
+    <div class="col-md-2 twenty">
+     •【第一日】<a target="_blank" href="https://drive.google.com/file/d/1iX5d9ujRUq_25US6dDhXxwj94edwB4dR/view?usp=sharing">第60-162頁</a>
+    </div>
+    <div class="col-md-2 twenty">L112 資料處理與分析概念<br><a target="_blank" href="https://drive.google.com/file/d/1A8ZvPrXoXxJYp03_1HaPsD7M6P5a5VlL/view?usp=sharing">指引一 </a></div>
+    <div class="col-md-2 twenty">
+      • 大數據、資料型態與結構，如數值型資料、文字資料、圖像資料等<br>
+      • 如資料收集、清理、分析和呈現、特徵工程、資料標準化等
+    </div>
+    <div class="col-md-2 twenty">
+      • <a target="_blank" href="https://www.youtube.com/watch?v=YKLS_feutUI&list=PLwGaDBtzBoU9gjO2xGFxpA_VhYICZZVvj&index=4" target="_blank">L11201 資料基本概念與來源</a><br>
+      • <a target="_blank" href="https://www.youtube.com/watch?v=6UzD9v241a8&list=PLwGaDBtzBoU9gjO2xGFxpA_VhYICZZVvj&index=5" target="_blank">L11202 資料整理與分析流程</a><br>
+      • <a target="_blank" href="https://www.youtube.com/watch?v=26IPY5s67aI&list=PLwGaDBtzBoU9gjO2xGFxpA_VhYICZZVvj&index=6" target="_blank">L11203 資料隱私與安全</a>
+    </div>
+    <div class="col-md-2 twenty">
+      • <a target="_blank" href="https://drive.google.com/file/d/1qG40iMDuD3qOF_d5Db6AvW5x7Y-D03Ub/view?usp=drive_link">講義</a><br>
+      • <a target="_blank" href="https://drive.google.com/file/d/14Wk-Or93IOEUx2xclXONiHv4cohU9f7d/view?usp=drive_link">講義</a><br>
+      • <a target="_blank" href="https://drive.google.com/file/d/1inaFTR--39r0Azk2IpG-JYUQHmaE71cp/view?usp=drive_link">講義</a>
+    </div>
+  </div>
+
+ <!-- ------------------------------------------------>
+  <div class="row">
+    <div class="col-md-2 twenty">1.<br>人工智慧基礎概論</div>
+    <div class="col-md-2 twenty">
+      •【第一日】<a target="_blank" href="https://drive.google.com/file/d/1t-mYFmQESjgINXJptoS9oV1MOOdDGAAj/view?usp=sharing">第186-246頁</a><br>
+      •【第一日】<a target="_blank" href="https://drive.google.com/file/d/1inxURr-G_H8IGgL8dsM3uuWkBqnf4N3-/view?usp=sharing">第247-265頁</a>
+    </div>
+    <div class="col-md-2 twenty">L113 機器學習概念<br><a target="_blank" href="https://drive.google.com/file/d/1A8ZvPrXoXxJYp03_1HaPsD7M6P5a5VlL/view?usp=sharing">指引一 </a></div>
+    <div class="col-md-2 twenty">
+      • 如機器學習基本原理與目的、模型訓練與泛化機制概念等<br>
+      • 機器學習模型與評估，如監督式學習、非監督式學習、半監督式學習、強化式學習、多模態學習、深度學習等
+    </div>
+    <div class="col-md-2 twenty">
+      • <a target="_blank" href="https://www.youtube.com/watch?v=H0eZZriNNHw&list=PLwGaDBtzBoU9gjO2xGFxpA_VhYICZZVvj&index=7" target="_blank">L11301 機器學習基本原理與目的</a><br>
+      • <a target="_blank" href="https://www.youtube.com/watch?v=lFdBKxpi4s8&list=PLwGaDBtzBoU9gjO2xGFxpA_VhYICZZVvj&index=8" target="_blank">L11302 常見的機器學習模型與評估方法</a>
+    </div>
+    <div class="col-md-2 twenty">
+      • <a target="_blank" href="https://drive.google.com/file/d/1cmMF4qg0L5lamxY8WrDY82g_SUJBbBpV/view?usp=drive_link">講義</a><br>
+      • <a target="_blank" href="https://drive.google.com/file/d/1k8sNdHk6mDAEvJaw6_iwW-Nhdd9YeAba/view?usp=drive_link">講義</a>
+      <hr>
+      • <a target="_blank" href="https://drive.google.com/file/d/1TmKjEsq5-mHZB34SXei4YWiIL3LY5Mpu/view?usp=drive_link">講義 Iris</a><br>
+      • <a target="_blank" href="https://drive.google.com/file/d/1ru1OStnmSEbmS9xWiIzTPEOiB35X8dLD/view?usp=drive_link">講義 MNIST</a><br>
+      • <a target="_blank" href="https://drive.google.com/file/d/1z1S3lmOTdmXPj50U6tKDCcSeX7GZn_sd/view?usp=sharing">講義 Reinforcement Learning</a><br>
+    </div>
+  </div>
+  
+ <!-- ------------------------------------------------>
+  <div class="row">
+    <div class="col-md-2 twenty">1.<br>人工智慧基礎概論</div>
+    <div class="col-md-2 twenty">
+      •【第二日】<a target="_blank" href="https://drive.google.com/file/d/1AO1djXB37JDAC48otOrih0YCAgzTkl0y/view?usp=sharing">第1-86頁</a>
+    </div>
+    <div class="col-md-2 twenty">L114 鑑別式 AI 與生成式 AI 概念<br><a target="_blank" href="https://drive.google.com/file/d/1A8ZvPrXoXxJYp03_1HaPsD7M6P5a5VlL/view?usp=sharing">指引一 </a></div>
+    <div class="col-md-2 twenty">
+      • 基本原理、運用技術測試與驗證、目的與特性、模型部署與效能管理等<br>
+      • 應用場域與情境，如電腦視覺、語音辨識、生成技術等
+    </div>
+    <div class="col-md-2 twenty">
+      • <a target="_blank" href="https://www.youtube.com/watch?v=FYs4SYkO3ZE&list=PLwGaDBtzBoU9gjO2xGFxpA_VhYICZZVvj&index=9" target="_blank">L11401 鑑別式 AI 與生成式 AI 的基本原理</a><br>
+      • <a target="_blank" href="https://www.youtube.com/watch?v=IWV9jYSK4BY&list=PLwGaDBtzBoU9gjO2xGFxpA_VhYICZZVvj&index=10" target="_blank">L11402 鑑別式 AI 與生成式 AI 的整合應用</a>
+    </div>
+      <div class="col-md-2 twenty">
+      • <a target="_blank" href="https://drive.google.com/file/d/1bl0MUgY6DdOP6afWNhtj1tVjRR5qzkym/view?usp=drive_link">講義</a><br>
+      • <a target="_blank" href="https://drive.google.com/file/d/1lf9v0JDFrzkz0ZC1qQge2A8BpJeEiLVb/view?usp=drive_link">講義</a>
+    </div>
+  </div>
+
+ <!-- ------------------------------------------------>
+  <div class="row twentykikyo">
+    <div class="col-md-2 twenty">2.<br>生成式 AI 應用與規劃</div>
+    <div class="col-md-2 twenty">
+      •【第三日】<a target="_blank" href="https://drive.google.com/file/d/1-K1jntY-x2yGKmW3TR9LutEBGWRExaXS/view?usp=sharing">第1-140頁</a>
+    </div>
+    <div class="col-md-2 twenty">L121 No code / Low code 概念<br><a target="_blank" href="https://drive.google.com/file/d/13wKxGL1ZxpZlb-D_suwjSq6OgyWYl7Mx/view?usp=sharing">指引二 </a></div>
+    <div class="col-md-2 twenty">
+       • No code / Low code 工具本身的基本認知與基礎概念<br>
+       • No code / Low code 一般基本的理論知識與實際在各場域應用的情況
+    </div>
+    <div class="col-md-2 twenty">
+      • <a target="_blank" href="https://www.youtube.com/watch?v=CAjTcF70LA4&list=PLwGaDBtzBoU-S9AfCdiBlDmV1aVuTqqXu" target="_blank">L12101 No Code 及Low Code 的基本概念</a><br>
+      • <a target="_blank" href="https://www.youtube.com/watch?v=Bd3UFFr19eg&list=PLwGaDBtzBoU-S9AfCdiBlDmV1aVuTqqXu&index=2" target="_blank">L12102 No Code Low Code 的優勢與限制</a></a>
+    </div>
+    <div class="col-md-2 twenty">
+      • <a target="_blank" href="https://drive.google.com/file/d/16_GNaP7uD6K2pz-FDFABXSaU0eJgbWyQ/view?usp=drive_link">講義</a><br>
+      • <a target="_blank" href="https://drive.google.com/file/d/1Wd3cTJPXdVmUhKDdRM2vfkdvM1iSNgP_/view?usp=drive_link">講義</a>
+    </div>
+  </div>
+
+ <!-- ------------------------------------------------>
+  <div class="row twentykikyo">
+    <div class="col-md-2 twenty">2.<br>生成式 AI 應用與規劃</div>
+    <div class="col-md-2 twenty">
+      •【第三日】<a target="_blank" href="https://drive.google.com/file/d/1MzwsQvNDdd729FHyp-6uAcnPoalgJOGM/view?usp=sharing">第141-227頁</a>
+    </div>
+    <div class="col-md-2 twenty">L122 生成式 AI 應用領域與工具使用<br><a target="_blank" href="https://drive.google.com/file/d/13wKxGL1ZxpZlb-D_suwjSq6OgyWYl7Mx/view?usp=sharing">指引二 </a></div>
+    <div class="col-md-2 twenty">
+       • 領域如文本、圖像和聲音等；工具如 OpenAI API、ChatGPT、Midjourney 、 CopilotStudio 、 VS Code for Copilot、Github Copilot、Cursor、Gemini 等<br>
+       • 如提示工程（提示詞框架、設計與優化等）、RAG、AI 工具整合等
+    </div>
+    <div class="col-md-2 twenty">
+      • <a target="_blank" href="https://www.youtube.com/watch?v=GxSrBxJCfek&list=PLwGaDBtzBoU-S9AfCdiBlDmV1aVuTqqXu&index=3" target="_blank">L12201 生成式AI應用領域與常見工具</a><br>
+      • <a target="_blank" href="https://www.youtube.com/watch?v=LffZsWNyjaU&list=PLwGaDBtzBoU-S9AfCdiBlDmV1aVuTqqXu&index=4" target="_blank">L12202 如何善用生成式AI工具</a>
+    </div>
+    <div class="col-md-2 twenty">
+      • <a target="_blank" href="https://drive.google.com/file/d/1drAouQGUqdz3Leb0eCYxSqyq2sHhfvm9/view?usp=drive_link">講義</a><br>
+      • <a target="_blank" href="https://drive.google.com/file/d/1KlD2cpIJ5TggrGD_HkXTHZuy4YdV72nr/view?usp=drive_link">講義</a>
+    </div>
+  </div>
+
+ <!-- ------------------------------------------------>
+  <div class="row twentykikyo bottomrow">
+    <div class="col-md-2 twenty">2.<br>生成式 AI 應用與規劃</div>
+    <div class="col-md-2 twenty">
+      •【第一日】<a target="_blank" href="https://drive.google.com/file/d/1EciTAq2UZcOs2kqgQlOrtdTd05QPTAjn/view?usp=sharing">第163-185頁</a><br>
+      •【第三日】<a target="_blank" href="https://drive.google.com/file/d/1JoRsWSlc4mMaXklSghGZ-os7vqpKdWMq/view?usp=sharing">第228-260頁</a>
+    </div>
+    <div class="col-md-2 twenty">L123 生成式 AI 導入評估規劃<br><a target="_blank" href="https://drive.google.com/file/d/13wKxGL1ZxpZlb-D_suwjSq6OgyWYl7Mx/view?usp=sharing">指引二 </a></div>
+    <div class="col-md-2 twenty">
+       • 如技術、工具、模型或效能評估、適用解決方案選擇、成本效益分析、AI 代理等；經濟部產業發展署《AI 導入指引》相關資料等<br>
+       • 如目標設置、資源分配、導入策略、因應措施、測試等<br>
+       • 如生成式 AI 倫理風險、資料安全隱私與合規性、風險影響等
+    </div>
+    <div class="col-md-2 twenty">
+      • <a target="_blank" href="https://www.youtube.com/watch?v=AtfPse-muBU&list=PLwGaDBtzBoU-S9AfCdiBlDmV1aVuTqqXu&index=5" target="_blank">L12301 生成式 AI 導入評估</a><br>
+      • <a target="_blank" href="https://www.youtube.com/watch?v=NEpJpBuNJ0A&list=PLwGaDBtzBoU-S9AfCdiBlDmV1aVuTqqXu&index=6" target="_blank">L12302 生成式 AI 導入規劃</a><br>
+      • <a target="_blank" href="https://www.youtube.com/watch?v=iNKS05UHEko&list=PLwGaDBtzBoU-S9AfCdiBlDmV1aVuTqqXu&index=7" target="_blank">L12303：生成式 AI 風險管理</a>
+    </div>
+    <div class="col-md-2 twenty">
+      • <a target="_blank" href="https://drive.google.com/file/d/1vgN4O2A-LNUcDg3Gd22RC13ElYeJLBfA/view?usp=drive_link">講義</a><br>
+      • <a target="_blank" href="https://drive.google.com/file/d/16CIvbOHsVbpZlpiZ_APi_J8gpQ9GhMwa/view?usp=drive_link">講義</a><br>
+      • <a target="_blank" href="https://drive.google.com/file/d/1UwjzCTXxeziuJb423k6tWqCN9-sGofAm/view?usp=drive_link">講義</a>
+    </div>
+  </div>
+
+ <!-- twentykikyo -->
+ <!-- twentykonparuiro -->
+
+
+  <!-- ------------------------------------------------>
+  <div class="row twentysora toprow">
+    <div class="col-md-2 twenty">
+      • <a target="_blank" href="https://ipd.nat.gov.tw/ipas/certification/AIAP/exam-info" target="_blank">官網</a><br>
+      • <a target="_blank" href="https://www.ipas.org.tw/api/proxy/uploads/certification/AIAP/115%E5%B9%B4%E5%BA%A6AI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB%E8%83%BD%E5%8A%9B%E9%91%91%E5%AE%9A%E7%B0%A1%E7%AB%A0(%E5%88%9D%E3%80%81%E4%B8%AD%E7%B4%9A)_0105_20260105184002.pdf" target="_blank">簡章</a><br>
+      • <a target="_blank" href="https://drive.google.com/file/d/1aRsOatobYRoQ_UIY7kfUMp35GjQhT_D7/view?usp=drive_link">說明會</a><br>
+    </div>
+    <div class="col-md-2 twenty">
+      經濟部產業發展署:<br>
+      • <a target="_blank" href="https://drive.google.com/file/d/1SvZp6DSrisxGLBdtjniDEC3VffsaMe2h/view?usp=sharing"> 推廣說明會(85頁)</a><br>
+      • <a target="_blank" href="https://drive.google.com/file/d/1gZ3UJ_NTipDanQtrd-ZBNWAWvBydmkUI/view?usp=drive_link"> AI人才三日班(1014頁)</a><br>
+      • <a target="_blank" href="https://drive.google.com/file/d/1ipW3Xnr0Zy5m_VcerB4vR6FsXlBWqK7I/view?usp=sharing">數位課程(工研院)</a><br>
+    </div>
+    <div class="col-md-2 twenty">
+      學習指引:<br>
+      • <a target="_blank" href="https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources">AI應用規劃師(初級)</a> <br>
+      • <a target="_blank" href="https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/AI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB(%E5%88%9D%E7%B4%9A)-%E5%AD%B8%E7%BF%92%E6%8C%87%E5%BC%95-%E7%A7%91%E7%9B%AE1_%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E5%9F%BA%E7%A4%8E%E6%A6%82%E8%AB%961141203_20251222172144.pdf">人工智慧基礎概論</a> <br>
+      • <a target="_blank" href="https://www.ipas.org.tw/api/proxy/uploads/certification_resource/bf93f438f7be48d295c1b40a34d79f3d/AI%E6%87%89%E7%94%A8%E8%A6%8F%E5%8A%83%E5%B8%AB(%E5%88%9D%E7%B4%9A)-%E5%AD%B8%E7%BF%92%E6%8C%87%E5%BC%95-%E7%A7%91%E7%9B%AE2_%E7%94%9F%E6%88%90%E5%BC%8FAI%E6%87%89%E7%94%A8%E8%88%87%E8%A6%8F%E5%8A%83114123_20251222172159.pdf">生成式AI應用與規劃 </a> <br>    
+    </div>
+    <div class="col-md-2 twenty">
+      <span class="GFG">極簡套餐:</span><br>
+      官方題庫:<br>
+      • <a target="_blank" href="https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources">歷屆考題</a> + <a href="https://chatgpt.com/" target="_blank">AI解說</a><br>
+      • <a target="_blank" href="https://tjhsieh.github.io/c/ai/ai2026s/hw/exam/114-9.pdf">樣題(114.09 版)</a> <br>
+      副廠題庫:<br>
+      • <a target="_blank" href="https://sustainnovation.cc/courses/ipas-ai-one/">S測驗</a> <br>
+    </div>
+    <div class="col-md-2 twenty">
+      參考書籍:<br>
+      • <a target="_blank" href="https://www.books.com.tw/products/0011036065?srsltid=AfmBOoqLN8L1mqjhZdH_j2Pca11_aBJ_u6-fK-NG8WchmuhFFmRBWetu">iPAS - AI應用規劃師初級應鑑指南</a><br>
+      臉書社團:<br>
+      • <a target="_blank" href="https://www.facebook.com/groups/565378679753294/posts/864230069868152/">iPAS AI應用規劃師考證讀書會&資源分享</a><br>
+    </div>
+    <div class="col-md-2 twenty">
+       YouTube頻道:<br>
+       • <a target="_blank" href="https://www.youtube.com/@EasonCheng-l5u">iPAS AI</a><br>
+       • <a target="_blank" href="https://www.youtube.com/watch?v=PpT7jfFSEV0">憶筆M.S.</a>, <a target="_blank" href="https://www.threads.com/@yibims"> yibims</a><br>
+       • <a target="_blank" href="https://www.youtube.com/@HungyiLeeNTU">李宏毅</a><br>
+       • <a target="_blank" href="https://www.youtube.com/@CCChen-168">CCChen AI學習</a><br>
+       • <a target="_blank" href="https://www.youtube.com/@ipasstudybuddy">iPAS自學路</a><br>
+       • <a target="_blank" href="https://www.youtube.com/@AI3C_BigUncle">林大叔</a><br>
+    </div>
+  </div>
+
+  <!-- ------------------------------------------------>
+  <div class="row twentysora bottomrow">
+    <div class="col-md-2 twenty">
+      <a target="_blank" href="https://ipd.nat.gov.tw/ipas/certification/AIAP/exam-info" target="_blank"><img src="./iPAS/achievement-img.png" width="100%" style="border-radius: 50%;"></a>
+    </div>
+    <div class="col-md-2 twenty">
+      <a target="_blank" href="https://drive.google.com/file/d/1gZ3UJ_NTipDanQtrd-ZBNWAWvBydmkUI/view?usp=drive_link"><img src="./iPAS/ff4a8d415f17dfd05190a2af90cf5176.jpg" width="100%" style="border-radius: 50%;"></a>
+      <a target="_blank" href="https://drive.google.com/file/d/1ipW3Xnr0Zy5m_VcerB4vR6FsXlBWqK7I/view"><img src="./iPAS/itri.png" width="100%" style="border-radius: 0%;"></a>
+    </div>
+    <div class="col-md-2 twenty"> 
+      <a target="_blank" href="https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources"><img src="./iPAS/1766732363687.jpg" width="100%" ></a>
+    </div>
+    <div class="col-md-2 twenty">
+      <a target="_blank" href="https://ipd.nat.gov.tw/ipas/certification/AIAP/exam-info" target="_blank"><img src="./iPAS/AIAP.png" width="100%" style="border-radius: 50%;"></a>
+      <a target="_blank" href="https://sustainnovation.cc/courses/ipas-ai-one/"><img src="./iPAS/cropped-S.png" width="100%"></a>
+    </div>
+    <div class="col-md-2 twenty">
+      <a target="_blank" href="https://www.books.com.tw/products/0011036065?srsltid=AfmBOoqLN8L1mqjhZdH_j2Pca11_aBJ_u6-fK-NG8WchmuhFFmRBWetu"><img src="./iPAS/mainCoverImage1_1548107.jpg" width="45%"></a>
+      <a target="_blank" href="https://www.facebook.com/groups/565378679753294/posts/864230069868152/"><img src="./iPAS/706277462_1351149993742402_287972547542797835_n.jpg" width="45%"></a>
+      <hr>
+      <a href="https://www.youtube.com/@ipasstudybuddy" target="_blank"><img src="./iPAS/55.png" width="100%"/></a>
+    </div>
+    <div class="col-md-2 twenty">
+      <a target="_blank" href="https://www.youtube.com/@EasonCheng-l5u"><img src="./iPAS/channels4_profile_EasonCheng-l5u.jpg" width="45%" style="border-radius: 50%;"></a>
+      <a target="_blank" href="https://www.youtube.com/watch?v=PpT7jfFSEV0"><img src="./iPAS/channels4_profile_yibims.jpg" width="45%" style="border-radius: 50%;"></a><br>
+      <a target="_blank" href="https://www.youtube.com/@CCChen-168"><img src="./iPAS/channels4_profile_CCChen-168.jpg" width="45%" style="border-radius: 50%;"></a>
+      <a target="_blank" href="https://www.youtube.com/@ipasstudybuddy"><img src="./iPAS/channels4_profile_ipasstudybuddy.jpg" width="45%" style="border-radius: 50%;"></a>
+      <a target="_blank" href="https://www.youtube.com/@AI3C_BigUncle"><img src="./iPAS/channels4_profile_AI3C_BigUncle.jpg" width="45%" style="border-radius: 50%;"></a>
+      <a target="_blank" href="https://www.youtube.com/@HungyiLeeNTU"><img src="./iPAS/channels4_profile_HungyiLeeNTU.jpg" width="45%" style="border-radius: 50%;"></a>
+    </div>
+  </div>
+
+
+
+  <!-- ------------------------------------------------>
+  <div class="row toprow bottomrow twentykonparuiro">
+    <div class="col-md-2 twenty">
+      • 李宏毅 <a target="_blank" href="https://www.youtube.com/playlist?list=PLJV_el3uVTsMhtt7_Y6sgTHGHp1Vb2P2J">【機器學習2021】</a><br>
+      • 李自然 <a href="https://www.youtube.com/watch?v=_VaEjGnHgOI" target="_blank"> 20分鐘讀懂</a><br>
+    </div>
+    <div class="col-md-2 twenty">
+      • Self-Attention<br>
+      <a target="_blank" href="https://docs.google.com/presentation/d/1Wi0RNyqBrEj5Qoo1SGEWxF-2UENAc4De/edit?usp=sharing&ouid=115156210972726726940&rtpof=true&sd=true"><img src="./img/ppt.svg" width="64px"></a>
+      <a target="_blank" href="https://www.youtube.com/watch?v=hYdO9CscNes&list=PLJV_el3uVTsMhtt7_Y6sgTHGHp1Vb2P2J&index=10"><img src="./img/mpg-video.svg" width="64px"></a>
+      <a target="_blank" href="https://www.youtube.com/watch?v=gmsMY5kc-zw&list=PLJV_el3uVTsMhtt7_Y6sgTHGHp1Vb2P2J&index=11"><img src="./img/mpg-video.svg" width="64px"></a><br>
+    </div>
+    <div class="col-md-2 twenty">
+      • Transformer <br>
+      <a target="_blank" href="https://docs.google.com/presentation/d/1dC2__B_9pBu9jMBnmFyp8k3rU95Q0mSc/edit?usp=sharing&ouid=115156210972726726940&rtpof=true&sd=true"><img src="./img/ppt.svg" width="64px"></a>
+      <a target="_blank" href="https://www.youtube.com/watch?v=n9TlOhRjYoc&list=PLJV_el3uVTsMhtt7_Y6sgTHGHp1Vb2P2J&index=12"><img src="./img/mpg-video.svg" width="64px"></a>
+      <a target="_blank" href="https://www.youtube.com/watch?v=N6aRv06iv2g&list=PLJV_el3uVTsMhtt7_Y6sgTHGHp1Vb2P2J&index=13"><img src="./img/mpg-video.svg" width="64px"></a><br>
+    </div>
+    <div class="col-md-2 twenty">
+      • BERT、淺談圖像生成模型原理<br>
+      <a target="_blank" href="https://youtu.be/gh0hewYkjgo?si=sPmNiryf3Avz6omU&t=240"><img src="./img/mpg-video.svg" width="64px"></a>
+      <a target="_blank" href="https://www.youtube.com/watch?v=ExXA05i8DEQ&list=PLJV_el3uVTsMhtt7_Y6sgTHGHp1Vb2P2J&index=20&t=9s"><img src="./img/mpg-video.svg" width="64px"></a>
+      |
+      <a target="_blank" href="https://www.youtube.com/watch?v=azBugJzmz-o"><img src="./img/mpg-video.svg" width="64px"></a>
+    </div>
+    <div class="col-md-2 twenty">
+      • Explainable ML<br>
+      <a target="_blank" href="https://speech.ee.ntu.edu.tw/~hylee/ml/ml2021-course-data/xai_v4.pdf"><img src="./img/pdf.svg" width="64px"></a>
+      <a target="_blank" href="https://youtu.be/WQY85vaQfTI?si=ahXZ1Pi7JaTynIpO&t=1020"><img src="./img/mpg-video.svg" width="64px"></a>
+      <a target="_blank" href="https://www.youtube.com/watch?v=0ayIPqbdHYQ"><img src="./img/mpg-video.svg" width="64px"></a><br>
+    </div>
+    <div class="col-md-2 twenty">
+      • LIME、速覽圖像生成常見模型<br>
+      <a target="_blank" href="https://www.youtube.com/watch?v=K1mWgthGS-A"><img src="./img/mpg-video.svg" width="64px"></a>
+      <a target="_blank" href="https://www.youtube.com/watch?v=OjqIVSwly4k"><img src="./img/mpg-video.svg" width="64px"></a>
+      |
+      <a target="_blank" href="https://www.youtube.com/watch?v=z83Edfvgd9g"><img src="./img/mpg-video.svg" width="64px"></a>
+    </div>
+  </div>
+
+  <!-- ------------------------------------------------>
+  <!-- ------------------------------------------------>
+
+
+
+
+<!-- ---------------------- -->
+</div>
+<!-- ---------------------- -->
+
+<!-- Optional JavaScript; choose one of the two! -->
+<!-- Option 1: Bootstrap Bundle with Popper -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-U1DAWAznBHeqEIlVSCgzq+c9gqGAJn5c/t99JyeKa9xxaYpSvHU5awsuZVVFIhvj" crossorigin="anonymous"></script>
+
+<!-- Option 2: Separate Popper and Bootstrap JS -->
+<!--
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js" integrity="sha384-eMNCOe7tC1doHpGoWe/6oMVemdAVTMs2xqW4mwXrXsW0L84Iytr2wi5v2QjrP/xp" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/js/bootstrap.min.js" integrity="sha384-cn7l7gDp0eyniUwwAZgrzD06kc/tftFf19TOAs2zVinnD/C7E91j9yyk5//jjpt/" crossorigin="anonymous"></script>
+-->
+
+</body>
+</html>
